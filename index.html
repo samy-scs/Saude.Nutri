@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Saúde e Nutrição</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+	<!-- TELA INICIAL DE SELEÇÃO/CADASTRO DE PERFIL -->
+	<div id="tela-entrada" class="overlay-entrada">
+		<div class="caixa-entrada">
+			<div class="logo-emoji">🥗</div>
+			<h1>Saúde e Nutrição</h1>
+			<p class="subtitulo">Seu dia saudável em um só lugar: água, comida, exercícios, estudos e peso.</p>
+
+			<div id="lista-perfis-entrada" class="lista-perfis"></div>
+
+			<div class="linha-form">
+				<input type="text" id="input-novo-nome-entrada" placeholder="Digite seu nome...">
+				<button class="btn-principal" onclick="entrarComNovoPerfil()">Começar</button>
+			</div>
+		</div>
+	</div>
+
+	<!-- CONTEÚDO PRINCIPAL DO APLICATIVO -->
+	<main class="container">
+		<!-- Cabeçalho dinâmico com saudação e resumo rápido do dia -->
+		<header id="cabecalho"></header>
+
+		<!-- Menu de navegação por abas -->
+		<nav class="menu-abas" id="menu-abas">
+			<button class="aba ativa" data-aba="cadastro" onclick="mudarAba('cadastro')">👤 Cadastro</button>
+			<button class="aba" data-aba="diario" onclick="mudarAba('diario')">📝 Dia a dia</button>
+			<button class="aba" data-aba="progresso" onclick="mudarAba('progresso')">📈 Progresso</button>
+			<button class="aba" data-aba="notificacoes" onclick="mudarAba('notificacoes')">🔔 Notificações</button>
+			<button class="aba" data-aba="exportar" onclick="mudarAba('exportar')">📤 Exportar</button>
+		</nav>
+
+		<!-- Onde o conteúdo de cada aba será carregado -->
+		<section id="conteudo-app"></section>
+	</main>
+
+	<!-- Aviso flutuante na tela (Toast) -->
+	<div id="toast" class="toast"></div>
+
+	<script src="script.js"></script>
+</body>
+</html>
